@@ -1,0 +1,57 @@
+            {
+  "window_title": "The Ants",
+  "use_bg": true,
+  "veces_incubar": 3,
+  "coords": {
+    "etapa1": {
+      "btn_x_popup": [414, 66],
+      "btn_salir_hormiguero": [475, 697],
+      "btn_tuerca": [28, 431],
+      "btn_reiniciar": [259, 613],
+      "btn_caza_auto": [176, 685],
+      "btn_no_popup": [360, 445]
+    },
+    "etapa2": {
+      "btn_entrar_hormiguero": [0, 0],
+      "btn_pluma_tareas": [0, 0],
+      "scroll_inicio": [0, 0],
+      "scroll_fin": [0, 0],
+      "btn_flecha_meteorito": [0, 0],
+      "btn_hormiga_dorada": [0, 0],
+      "btn_recoger_1": [0, 0],
+      "btn_recoger_2": [0, 0],
+      "btn_confirmar_recogido": [0, 0],
+      "btn_enviar_1": [0, 0],
+      "hormiga_origen": [0, 0],
+      "slot_mas_destino": [0, 0],
+      "btn_enviar_2": [0, 0],
+      "btn_retroceder": [0, 0]
+    },
+    "etapa3": {
+      "btn_alianza": [0, 0],
+      "btn_evolucion": [0, 0],
+      "btn_estrella_recomendado": [0, 0],
+      "btn_donar_medio": [0, 0],
+      "btn_x_1": [0, 0],
+      "btn_x_2": [0, 0]
+    },
+    "etapa4": {
+      "btn_capullo_amarillo": [0, 0],
+      "btn_gratis": [0, 0],
+      "btn_retroceder": [0, 0]
+    },
+    "etapa5": {
+      "btn_mariquita": [0, 0],
+      "btn_balanza": [0, 0],
+      "cuadrados_naranjas": [
+        [0, 0],
+        [0, 0],
+        [0, 0],
+        [0, 0]
+      ],
+      "btn_comprar": [0, 0],
+      "zona_inferior_cerrar": [0, 0],
+      "btn_retroceder": [0, 0]
+    }
+  }
+}
